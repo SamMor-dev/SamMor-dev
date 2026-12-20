@@ -5,11 +5,11 @@
 ### **Desenvolvedor de Sistemas & Engenheiro Android**
 *Focado em arquitetura nativa, performance bruta no silício e código indestrutível.*
 
-[![License: BSD 2-Clause](https://img.shields.io/badge/License-BSD_2--Clause-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 </div>
 
 ### 🛠️ Stack & Ecossistema
-* **Sistemas & Baixo Nível:** Linux, POSIX, Shell Scripting (`.sh`) e Ambientes Embarcados.
+* **Sistemas & Baixo Nível:** Linux, POSIX, Rust, Vibecoding e Ambientes Embarcados.
 * **Arquitetura & Qualidade:** Arquitetura Modular (Filosofia Unix).
 
 ---
@@ -31,7 +31,7 @@ Em vez de monolitos inflados e poluídos por licenças virais, construo **ferram
 ### ⚙️ Filosofia & Pragmatismo
 
 * **Menos é infinitamente mais:** Se um utilitário precisa de milhares de linhas de código morto para rodar uma função simples, é amadorismo.
-* **Liberdade Comercial Real (BSD 2-Clause):** Código construído sob licenças permissivas. Sem dogmas, sem atrito jurídico, sem contaminação *copyleft* e pronto para gerar valor real.
+* **Liberdade Comercial Real (MIT License):** Código construído sob licenças permissivas. Sem dogmas, sem atrito jurídico, sem contaminação *copyleft* e pronto para gerar valor real.
 * **Performance no Metal:** Engenharia de vanguarda entrega utilidade prática, velocidade instantânea e eficiência extrema para quem trabalha e joga.
 
 ---
