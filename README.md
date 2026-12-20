@@ -5,7 +5,7 @@
 ### **Desenvolvedor de Sistemas & Engenheiro Android**
 *Focado em arquitetura nativa, performance bruta no silício e código indestrutível.*
 
-[![License: BSD 2-Clause](https://img.shields.io/badge/License-BSD_2--Clause-blue.svg?style=for-the-badge)](https://opensource.org/licenses/BSD-2-Clause)
+[![License: BSD 2-Clause](https://img.shields.io/badge/License-BSD_2--Clause-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 </div>
 
 ### 🛠️ Stack & Ecossistema
