@@ -2,7 +2,7 @@
 
 # 👋 Olá, eu sou Sam Moreno
 
-### **Desenvolvedor de Sistemas & Engenheiro Android**
+### **Desenvolvedor de Sistemas & Engenheiro de Software**
 *Focado em arquitetura nativa, performance bruta no silício e código indestrutível.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
@@ -22,7 +22,7 @@ O design de baixo nível, a gestão de memória, as chamadas de sistema, e a sel
 
 ---
 
-### ⚡ Ecossistema de Projetos: A Filosofia Unix no Android
+### ⚡ Ecossistema de Projetos: A Filosofia Unix
 
 Em vez de monolitos inflados e poluídos por licenças virais, construo **ferramentas dedicadas, leves e de alta fidelidade**:
 
