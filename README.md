@@ -3,7 +3,7 @@
 # 👋 Olá, eu sou Sam Moreno
 
 ### **Desenvolvedor de Sistemas & Engenheiro de Software**
-*Focado em arquitetura nativa, performance bruta no silício e código bom.*
+*Focado em arquitetura nativa, performance bruta no silício e código melhor.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 </div>
@@ -38,6 +38,6 @@ Em vez de monolitos inflados e poluídos por licenças virais, construo **ferram
 
 <div align="center">
 
-> 📊 *"Pragmatismo, performance bruta e código indestrutível acima de qualquer proselitismo de software."*
+> 📊 *"Pragmatismo, performance bruta e código melhor acima de qualquer proselitismo de software."*
 
 </div>
