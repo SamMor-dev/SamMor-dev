@@ -3,7 +3,7 @@
 # 👋 Olá, eu sou Sam Moreno
 
 ### **Desenvolvedor de Sistemas & Engenheiro de Software**
-*Focado em arquitetura nativa, performance bruta no silício e código indestrutível.*
+*Focado em arquitetura nativa, performance bruta no silício e código bom.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 </div>
