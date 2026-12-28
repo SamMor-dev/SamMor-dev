@@ -2,7 +2,7 @@
 
 # Olá, eu sou Sam Moreno
 
-### **Desenvolvedor de Sistemas & Engenheiro de Software**
+### **Desenvolvedor de Sistemas & Engenheiro de Software independente**
 *Arquitetura nativa, performance real e software sem bloat.*
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
@@ -42,6 +42,7 @@ Em vez de monolitos inflados ou amarrados a licenças restritivas, construo **fe
 
 - **Menos é mais:** Se um utilitário precisa de milhares de linhas de código morto para resolver um problema simples, está mal desenhado.
 - **Liberdade Comercial Real (MIT / BSD / Apache 2.0):** Software construído sob licenças permissivas. Sem dogmas, sem atrito jurídico e pronto para uso real.
+- **Integridade e Conformidade de Licenças:** Liberdade exige responsabilidade. Cumpro rigorosamente os termos de cada componente utilizado — preservando avisos de copyright, textos de licença originais e atribuições devidas em cada projeto e distribuição.
 - **Performance no Metal:** Eficiência de recursos e resposta instantânea para quem trabalha e joga.
 
 ---
