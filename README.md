@@ -1,16 +1,24 @@
 <div align="center">
 
-# 👋 Olá, eu sou Sam Moreno
+# Olá, eu sou Sam Moreno
 
 ### **Desenvolvedor de Sistemas & Engenheiro de Software**
-*Focado em arquitetura nativa, performance bruta no silício e código melhor.*
+*Arquitetura nativa, performance real e software sem bloat.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
+
 </div>
 
+---
+
 ### 🛠️ Stack & Ecossistema
-* **Sistemas & Baixo Nível:** Linux, POSIX, Go, Vibecoding e Ambientes Embarcados.
-* **Arquitetura & Qualidade:** Arquitetura Modular (Filosofia Unix).
+
+- **Sistemas & Infraestrutura:** Linux, POSIX, Podman (rootless), ambientes isolados e embarcados.
+- **Linguagens & Interfaces:** Go, CLI/TUI nativas e GUIs leves com Fyne (BSD 3-Clause).
+- **Arquitetura:** Design modular (Filosofia Unix), binários enxutos e zero dependências desnecessárias.
 
 ---
 
@@ -18,26 +26,28 @@
 
 > **A inteligência artificial é a esteira de execução; o humano é o arquiteto.**
 
-O design de baixo nível, a gestão de memória, as chamadas de sistema, e a seleção cirúrgica de dependências são ditados e controlados por mim. A IA atua na geração e sintaxe sob rigorosa validação, testes de estresse e tolerância zero a vazamentos de memória (*memory leaks*) e código morto.
+O design de baixo nível, a arquitetura, as chamadas de sistema e a seleção cirúrgica de dependências e licenças são definidos por mim. A IA entra como aceleradora de sintaxe e iteração, sempre sob revisão rigorosa, validação prática e tolerância zero a código morto ou vazamento de recursos.
 
 ---
 
-### ⚡ Ecossistema de Projetos: A Filosofia Unix
+### ⚡ Projetos em Destaque
 
-Em vez de monolitos inflados e poluídos por licenças virais, construo **ferramentas dedicadas, leves e de alta fidelidade**:
+Em vez de monolitos inflados ou amarrados a licenças restritivas, construo **ferramentas dedicadas, leves e permissivas**:
+
+- **SamContainer** *(MIT)* — Alternativa *clean-room* para gerenciamento de containers Linux em **Go + Podman rootless**. Um único motor compartilhado (`internal/engine`) alimentando **CLI, TUI e GUI (Fyne)**, sem daemon próprio e sem camadas pesadas de shell script.
 
 ---
 
 ### ⚙️ Filosofia & Pragmatismo
 
-* **Menos é infinitamente mais:** Se um utilitário precisa de milhares de linhas de código morto para rodar uma função simples, é amadorismo.
-* **Liberdade Comercial Real (MIT License):** Código construído sob licenças permissivas. Sem dogmas, sem atrito jurídico, sem contaminação *copyleft* e pronto para gerar valor real.
-* **Performance no Metal:** Engenharia de vanguarda entrega utilidade prática, velocidade instantânea e eficiência extrema para quem trabalha e joga.
+- **Menos é mais:** Se um utilitário precisa de milhares de linhas de código morto para resolver um problema simples, está mal desenhado.
+- **Liberdade Comercial Real (MIT / BSD / Apache 2.0):** Software construído sob licenças permissivas. Sem dogmas, sem atrito jurídico e pronto para uso real.
+- **Performance no Metal:** Eficiência de recursos e resposta instantânea para quem trabalha e joga.
 
 ---
 
 <div align="center">
 
-> 📊 *"Pragmatismo, performance bruta e código melhor acima de qualquer proselitismo de software."*
+> *"Pragmatismo, performance bruta e código melhor acima de qualquer proselitismo de software."*
 
 </div>
