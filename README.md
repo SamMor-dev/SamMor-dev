@@ -9,7 +9,7 @@
 </div>
 
 ### 🛠️ Stack & Ecossistema
-* **Sistemas & Baixo Nível:** Linux, POSIX, Rust, Vibecoding e Ambientes Embarcados.
+* **Sistemas & Baixo Nível:** Linux, POSIX, Go, Vibecoding e Ambientes Embarcados.
 * **Arquitetura & Qualidade:** Arquitetura Modular (Filosofia Unix).
 
 ---
